@@ -29,9 +29,9 @@ const BOARD_BLUE = '#2F38B0';
 
 const WEB_PORTS = [
   { name: 'ADOFAI 2014 BACKUP', href: 'games/adofai/', ready: true },
-  { name: 'BEATBLOCK WEB', href: 'games/bb-web/', ready: true },
-  { name: 'DELTARUNE WEB', href: 'games/dr-web/', ready: true },
-  { name: 'UNDERTALE WEB', href: 'games/ut-web/', ready: true },
+  { name: 'BEATBLOCK WEB', href: 'https://rrumeerd.github.io/beatblock-webport', ready: true },
+  { name: 'DELTARUNE WEB', href: 'https://rrumeerd.github.io/dr-webport', ready: true },
+  { name: 'UNDERTALE WEB', href: 'https://rrumeerd.github.io/undertale-webport', ready: true },
 ];
 
 const DEVICES = [
@@ -39,7 +39,7 @@ const DEVICES = [
   { name: 'WINDOWS 11 IN BROWSER', href: 'games/win11/', ready: true },
   { name: 'UNDERTALE BATTLE', href: 'games/ut-battle/', ready: true },
   { name: 'DELTAROOMS', href: 'games/rooms/', ready: true },
-  { name: 'DR BROWSER BATTLES', href: 'https://www.rrumeerd-sirk.github.io/teste', ready: true },
+  { name: 'DR BROWSER BATTLES', href: 'https://rrumeerd.github.io/dr-battles', ready: true },
   { name: 'DELTAVILE (W.I.P)', href: 'games/deltavile/', ready: true },
   { name: 'Guess the song', href: 'games/songs/', ready: true },
 ];
