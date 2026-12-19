@@ -29,9 +29,10 @@ const BOARD_BLUE = '#2F38B0';
 
 const WEB_PORTS = [
   { name: 'ADOFAI 2014 BACKUP', href: 'games/adofai/', ready: true },
-  { name: 'BEATBLOCK WEB', href: 'https://rrumeerd.github.io/beatblock-webport', ready: true },
-  { name: 'DELTARUNE WEB', href: 'https://rrumeerd.github.io/dr-webport', ready: true },
-  { name: 'UNDERTALE WEB', href: 'https://rrumeerd.github.io/undertale-webport', ready: true },
+  { name: 'BEATBLOCK WEBPORT', href: 'https://rrumeerd.github.io/beatblock-webport', ready: true },
+  { name: 'DELTARUNE WEBPORT', href: 'https://rrumeerd.github.io/dr-webport', ready: true },
+  { name: 'UNDERTALE WEBPORT', href: 'https://rrumeerd.github.io/undertale-webport', ready: true },
+  { name: 'ONESHOT WEBPORT', href: 'https://rrumeerd.github.io/oneshot-webport', ready: true },
 ];
 
 const DEVICES = [
