@@ -32,6 +32,8 @@ const WEB_PORTS = [
   { name: 'DELTARUNE WEBPORT', href: 'https://rrumeerd.github.io/dr-webport', ready: true },
   { name: 'UNDERTALE WEBPORT', href: 'https://rrumeerd.github.io/undertale-webport', ready: true },
   { name: 'ONESHOT WEBPORT', href: 'https://rrumeerd.github.io/oneshot-webport', ready: true },
+  { name: 'DELTATRAVELERS WEBPORT', href: 'https://rrumeerd.github.io/deltatravelers-webport', ready: true },
+  
 ];
 
 const DEVICES = [
