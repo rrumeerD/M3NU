@@ -37,11 +37,8 @@ const WEB_PORTS = [
 const DEVICES = [
   { name: 'WEB PORTS', href: null, ready: true, submenu: 'webports' },
   { name: 'WINDOWS 11 IN BROWSER', href: 'https://rrumeerd.github.io/win11', ready: true },
-  { name: 'UNDERTALE BATTLE', href: 'games/ut-battle/', ready: true },
-  { name: 'DELTAROOMS', href: 'games/rooms/', ready: true },
   { name: 'DR BROWSER BATTLES', href: 'https://rrumeerd.github.io/dr-battles', ready: true },
-  { name: 'DELTAVILE (W.I.P)', href: 'https://rrumeerd.github.io/ut-battles', ready: true },
-  { name: 'Guess the song', href: 'games/songs/', ready: true },
+  { name: 'UT BROWSER BATTLES', href: 'https://rrumeerd.github.io/ut-battles', ready: true },
 ];
 
 const DELTARUNE_GAMES = [
