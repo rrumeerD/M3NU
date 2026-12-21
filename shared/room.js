@@ -34,11 +34,14 @@ const WEB_PORTS = [
   { name: 'ONESHOT WEBPORT', href: 'https://rrumeerd.github.io/oneshot-webport', ready: true },
   { name: 'DELTATRAVELERS WEBPORT', href: 'https://rrumeerd.github.io/deltatravelers-webport', ready: true },
   { name: 'UT YELLOW WEBPORT', href: 'https://rrumeerd.github.io/utyellow-webport', ready: true },
+  { name: 'GD WORLD WEBPORT', href: 'https://rrumeerd.github.io/gd-world-webport', ready: true },
+  { name: 'GD SUBZERO WEBPORT', href: 'https://rrumeerd.github.io/gd-subzero-webport', ready: true },
+  { name: 'GD MELTDOWN WEBPORT', href: 'https://rrumeerd.github.io/gd-meltdown-webport', ready: true },
 ];
 
 const DEVICES = [
   { name: 'WEB PORTS', href: null, ready: true, submenu: 'webports' },
-  { name: 'WINDOWS 11 IN BROWSER', href: 'https://rrumeerd.github.io/win11', ready: true },
+  { name: 'WINDOWS 11 IN BROWSER', href: 'https://rrumeerd.github.io/win11', ready: false },
   { name: 'DR BROWSER BATTLES', href: 'https://rrumeerd.github.io/dr-battles', ready: true },
   { name: 'UT BROWSER BATTLES', href: 'https://rrumeerd.github.io/ut-battles', ready: true },
 ];
