@@ -41,7 +41,7 @@ const WEB_PORTS = [
 
 const DEVICES = [
   { name: 'WEB PORTS', href: null, ready: true, submenu: 'webports' },
-  { name: 'WINDOWS 11 IN BROWSER', href: 'https://rrumeerd.github.io/win11', ready: false },
+  { name: '-- BROWSER BATTLES --', href: null, ready: true },
   { name: 'DR BROWSER BATTLES', href: 'https://rrumeerd.github.io/dr-battles', ready: true },
   { name: 'UT BROWSER BATTLES', href: 'https://rrumeerd.github.io/ut-battles', ready: true },
 ];
