@@ -28,6 +28,10 @@ const BOARD_BLUE = '#2F38B0';
 
 
 const WEB_PORTS = [
+
+];
+
+const DEVICES = [
   { name: 'BEATBLOCK WEBPORT', href: 'https://rrumeerd.github.io/beatblock-webport', ready: true },
   { name: 'DELTARUNE WEBPORT', href: 'https://rrumeerd.github.io/dr-webport', ready: true },
   { name: 'UNDERTALE WEBPORT', href: 'https://rrumeerd.github.io/undertale-webport', ready: true },
@@ -39,18 +43,9 @@ const WEB_PORTS = [
   { name: 'GD MELTDOWN WEBPORT', href: 'https://rrumeerd.github.io/gd-meltdown-webport', ready: true },
 ];
 
-const DEVICES = [
-  { name: 'WEB PORTS', href: null, ready: true, submenu: 'webports' },
-  { name: '-- BROWSER BATTLES --', href: null, ready: true },
+const DELTARUNE_GAMES = [
   { name: 'DR BROWSER BATTLES', href: 'https://rrumeerd.github.io/dr-battles', ready: true },
   { name: 'UT BROWSER BATTLES', href: 'https://rrumeerd.github.io/ut-battles', ready: true },
-];
-
-const DELTARUNE_GAMES = [
-  { name: 'JEVIL', href: 'games/jevil/', ready: true },
-  { name: 'KNIGHT (W.I.P)', href: 'games/knight/?mode=normal', ready: true },
-  { name: 'KNIGHT (PRACTICE)', href: 'games/knight/?mode=practice', ready: true },
-  { name: 'KNIGHT (SINGLE ATTACK)', href: null, ready: true, submenu: 'attack' },
 ];
 
 const ATTACKS = [
