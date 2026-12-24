@@ -166,12 +166,12 @@
 
 <div id="failed">
   <p>* THE ROOM DID NOT LOAD.</p>
-  <a href="/M3NU/">&larr; THE DEVICE</a>
+  <a href="/M3NU/">&larr; refresh</a>
 </div>
 
 <script type="module">
   import { runRoom } from '/M3NU/shared/room.js?v=jevil1';
-  import { loadPrefs, savePrefs } from '/M3NU/shared/device.js';
+  import { loadPrefs, savePrefs } from '/shared/device.js';
 
   const canvas = document.getElementById('room');
 
@@ -200,9 +200,9 @@
         room.suspend(true);
 
       },
-      base: '/M3NU/assets/room/',
-      mantleBase: '/M3NU/assets/mantle/',
-      tvBase: '/M3NU/assets/tv/',
+      base: '/assets/room/',
+      mantleBase: '/assets/mantle/',
+      tvBase: '/assets/tv/',
     });
   } catch (err) {
     document.getElementById('failed').style.display = 'flex';
